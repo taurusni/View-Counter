@@ -92,13 +92,13 @@ Example badge for V2ray_tls_ws repository
 			</a>
 		</td>
 		<td>
-			11/12/2025, 1:25:03 AM
+			12/8/2026, 9:54:39 AM
 		</td>
 		<td>
-			46
+			47
 		</td>
 		<td>
-			91
+			92
 		</td>
 	</tr>
 	<tr>
