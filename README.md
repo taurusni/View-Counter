@@ -60,13 +60,13 @@ Example badge for V2ray_tls_ws repository
 			</a>
 		</td>
 		<td>
-			12/26/2026, 4:41:12 AM
+			12/28/2026, 4:53:20 AM
 		</td>
 		<td>
-			67
+			68
 		</td>
 		<td>
-			168
+			169
 		</td>
 	</tr>
 	<tr>
@@ -108,13 +108,13 @@ Example badge for V2ray_tls_ws repository
 			</a>
 		</td>
 		<td>
-			12/23/2026, 4:52:15 AM
+			12/28/2026, 4:53:19 AM
 		</td>
 		<td>
-			27
+			28
 		</td>
 		<td>
-			51
+			52
 		</td>
 	</tr>
 	<tr>
